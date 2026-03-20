@@ -1,0 +1,59 @@
+*  {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html {
+    height: 100vh;
+
+}
+
+body, main, .cafe {
+    height: 100%;
+}
+
+.cafe {
+    background: url(../imagenes/cafe.jpg);
+    background-size:100% 100%; 
+}
+
+
+
+.title {
+    width: 30%;
+    height: 30%;
+    color: white;
+    display: flex  ; 
+    gap: 10px;
+    
+      
+}
+
+.subtitle{
+    color: antiquewhite;
+
+}
+
+.boton{
+    width: 10%;
+    height: 5%;
+    border: none;
+    text-decoration: none;
+    padding: 7px 20px;
+    background: firebrick;
+    color: white;
+}
+
+.boton2{
+    width: 10%;
+    height: 5%;
+    border: none;
+    text-decoration: none;
+    padding: 7px 20px;
+    background:transparent;
+    color: white;
+    
+    
+}
